@@ -4,14 +4,32 @@
 ### Imagen Original
 ![alt text](image.png)
 
-### Imagen con Deteccion
+### Escala de grises
 ![alt text](image-1.png)
 
-### Imagen normalizada (minimizada)
+### Canales BGR
 ![alt text](image-2.png)
 
-### Imagen recortada
+### Deteccion de rostro
 ![alt text](image-3.png)
 
-### Imagen redimensionada
+### Enderezada
 ![alt text](image-4.png)
+
+### Volteada 45 grados
+![alt text](image-5.png)
+
+### Volteada 90 grados
+![alt text](image-6.png)
+
+### Recorte rostro
+![alt text](image-7.png)
+
+### Interpolaciones
+![alt text](image-8.png)
+
+### Minimizada
+![alt text](image-9.png)
+
+### CNN Tensor
+![alt text](image-10.png)
